@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Голоден как волк? · ЕСТЬ</title>
+<meta name="description" content="Рецепты для студентов. Выбери блюдо по бюджету, времени и технике на кухне.">
+<meta name="theme-color" content="#150f18">
+<link rel="icon" href="assets/sign.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/golos-text-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/main.css"><script defer src="js/app.js"></script>
+</head><body>
+<a class="skip" href="#main">К содержанию</a>
+<header><div class="wrap bar"><a class="brand" href="index.html" aria-label="ЕСТЬ, главная"><img src="assets/logo.svg" alt="ЕСТЬ" width="116" height="59"></a>
+<button hidden class="switch" aria-expanded="false" aria-controls="links">Меню</button>
+<nav id="links" aria-label="Основная навигация"><a href="index.html" aria-current="page">Главная</a><a href="recipes.html">Рецепты</a><a href="about.html">О сервисе</a><a href="styleguide.html">Стайлгайд</a></nav>
+<a class="saved" href="saved.html">Избранное <span data-count>0</span></a>
+</div></header>
+<main id="main"><div class="hero"><div class="wrap">
+    <h1 class="sr">ЕСТЬ. Рецепты для студентов</h1>
+    <div aria-live="polite"><section class="scene" id="wolf" aria-label="Волк" >
+      <div class="hero-copy"><h2>Голоден как волк?</h2><p>Возьми паузу между парами. Подбери рецепт под свой бюджет и посчитай продукты на всю компанию.</p>
+      <a class="btn" href="recipes.html">Подобрать рецепт</a></div>
+      <img class="beast" src="assets/wolf.svg" alt="Студент протягивает еду своей тени. Перед ним волк." width="665" height="650">
+    </section><section class="scene" id="raven" aria-label="Ворона" hidden>
+      <div class="hero-copy"><h2>Опять клюёшь носом?</h2><p>Хватит клевать по крошке. Выбери, что приготовить до следующей пары.</p>
+      <a class="btn" href="recipes.html?time=10">Подобрать рецепт</a></div>
+      <img class="beast" src="assets/raven.svg" alt="Студент протягивает еду своей тени. Перед ним ворона." width="665" height="650">
+    </section><section class="scene" id="hedgehog" aria-label="Ёж" hidden>
+      <div class="hero-copy"><h2>Всё колется?</h2><p>Отложи макет и позови своих. На кухне хватит одного чайника, чтобы собрать обед на троих.</p>
+      <a class="btn" href="recipes.html?tool=Чайник">Подобрать рецепт</a></div>
+      <img class="beast" src="assets/hedgehog.svg" alt="Студент протягивает еду своей тени. Перед ним ёж." width="665" height="650">
+    </section></div>
+    <div class="variants" role="group" aria-label="Выбери свою тень"><button type="button" data-beast="wolf" aria-controls="wolf" aria-pressed="true">Волк</button><button type="button" data-beast="raven" aria-controls="raven" aria-pressed="false">Ворона</button><button type="button" data-beast="hedgehog" aria-controls="hedgehog" aria-pressed="false">Ёж</button></div>
+  </div></div>
+<section class="wrap space">
+  <div class="split"><h2>Пока идёт перерыв</h2><a class="under" href="recipes.html">Все рецепты</a></div>
+  <div class="grid"><article class="card" data-id="sandwich" data-price="85" data-minutes="10" data-tool="Сковорода">
+    <a href="sandwich.html"><div class="dish dish-3" aria-hidden="true"></div>
+      <h3>Сэндвич с сыром</h3>
+      <p class="meta">10 мин · ≈ 85 ₽ · Сковорода</p>
+    </a><button type="button" class="bookmark" data-save="sandwich" aria-pressed="false" aria-label="В избранное. Сэндвич с сыром"><svg width="21" height="25" viewBox="0 0 22 26" aria-hidden="true"><path d="M3 2H19V23L11 17L3 23Z" stroke="currentColor" stroke-width="2"/></svg></button>
+  </article><article class="card" data-id="couscous" data-price="130" data-minutes="10" data-tool="Чайник">
+    <a href="couscous.html"><div class="dish dish-5" aria-hidden="true"></div>
+      <h3>Кускус с овощами</h3>
+      <p class="meta">10 мин · ≈ 130 ₽ · Чайник</p>
+    </a><button type="button" class="bookmark" data-save="couscous" aria-pressed="false" aria-label="В избранное. Кускус с овощами"><svg width="21" height="25" viewBox="0 0 22 26" aria-hidden="true"><path d="M3 2H19V23L11 17L3 23Z" stroke="currentColor" stroke-width="2"/></svg></button>
+  </article><article class="card" data-id="oats" data-price="45" data-minutes="7" data-tool="Чайник">
+    <a href="oats.html"><div class="dish dish-2" aria-hidden="true"></div>
+      <h3>Овсянка с бананом</h3>
+      <p class="meta">7 мин · ≈ 45 ₽ · Чайник</p>
+    </a><button type="button" class="bookmark" data-save="oats" aria-pressed="false" aria-label="В избранное. Овсянка с бананом"><svg width="21" height="25" viewBox="0 0 22 26" aria-hidden="true"><path d="M3 2H19V23L11 17L3 23Z" stroke="currentColor" stroke-width="2"/></svg></button>
+  </article></div>
+  <p class="hint">Время и цена указаны для одной порции. Для расчёта мы взяли примерные цены. В магазине стоимость продуктов может отличаться.</p>
+</section>
+<section class="band"><div class="wrap duo"><img loading="lazy" src="assets/kit.webp" alt="Три порции в одной упаковке с разными зверями">
+<div class="copy"><h2>Один проект.<br>Три зверя.</h2><p>Пока один правит текст, а второй собирает макет, третий может приготовить ужин. Начните со списка продуктов на троих.</p>
+<a class="btn" href="pasta.html?n=3">Приготовить на троих</a></div></div></section></main>
+<footer><div class="wrap bar"><a class="brand" href="index.html" aria-label="ЕСТЬ, главная"><img src="assets/logo.svg" alt="ЕСТЬ" width="116" height="59"></a><p>Студенческие рецепты</p>
+<nav aria-label="Дополнительно"><a href="about.html">О сервисе</a><a href="styleguide.html#kit">UI Kit</a><a href="#main">Наверх</a></nav>
+</div></footer></body></html>

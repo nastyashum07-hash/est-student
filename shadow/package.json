@@ -1,0 +1,12 @@
+{
+  "name": "est-zverinaya-ten",
+  "description": "ЕСТЬ. Звериная тень. Рецепты для студентов и стайлгайд.",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node scripts/check.mjs && node --check dist/js/app.js"
+  }
+}

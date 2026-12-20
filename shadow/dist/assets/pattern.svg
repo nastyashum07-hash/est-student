@@ -1,0 +1,1 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 180"><defs><pattern id="thorns" width="136" height="90" patternUnits="userSpaceOnUse"><path fill="#9c45ba" d="M0 45 34 0 33 26 70 5 22 69 37 40ZM68 90 102 45 101 71 136 50 90 114 105 85Z"/><path fill="#ff5015" d="M70 45 81 29 92 45 81 61Z"/></pattern></defs><path fill="url(#thorns)" d="M0 0H680V180H0Z"/></svg>
