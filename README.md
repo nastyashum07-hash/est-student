@@ -6,12 +6,12 @@
 
 | Концепция | Сайт | Правила и графика | Компоненты |
 | --- | --- | --- | --- |
-| Расписание-плита | [Главная](https://nastyashum07-hash.github.io/est-student/egg/) | [Стайлгайд](https://nastyashum07-hash.github.io/est-student/egg/styleguide.html) | [UI Kit](https://nastyashum07-hash.github.io/est-student/egg/styleguide.html#ui) |
-| Звериная тень | [Главная](https://nastyashum07-hash.github.io/est-student/shadow/) | [Стайлгайд](https://nastyashum07-hash.github.io/est-student/shadow/styleguide.html) | [UI Kit](https://nastyashum07-hash.github.io/est-student/shadow/styleguide.html#kit) |
+| Расписание-плита | [Главная](https://nastyashum07-hash.github.io/est-student/egg/) | [Стайлгайд](https://nastyashum07-hash.github.io/est-student/egg-guide/) | [UI Kit](https://nastyashum07-hash.github.io/est-student/egg-guide/#ui) |
+| Звериная тень | [Главная](https://nastyashum07-hash.github.io/est-student/shadow/) | [Стайлгайд](https://nastyashum07-hash.github.io/est-student/shadow-guide/) | [UI Kit](https://nastyashum07-hash.github.io/est-student/shadow-guide/#kit) |
 
 ## Как устроен проект
 
-В папках [egg](egg/) и [shadow](shadow/) находятся два самостоятельных проекта. На каждом сайте 11 страниц. Сборка не требует установки пакетов. Для разработки нужен Node.js 20 или новее. Иллюстрации и фотомокапы созданы для учебного проекта с помощью генеративной графики.
+В папках [egg](egg/) и [shadow](shadow/) находятся два самостоятельных проекта. В каждой концепции 10 страниц сервиса и отдельный стайлгайд. Папки egg-guide и shadow-guide содержат самостоятельные версии руководств со своими локальными ресурсами. Сборка не требует установки пакетов. Для разработки нужен Node.js 20 или новее. Иллюстрации и фотомокапы созданы для учебного проекта с помощью генеративной графики.
 
 Из корня репозитория запустите
 
