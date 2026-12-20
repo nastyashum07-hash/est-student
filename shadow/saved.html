@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Избранное · ЕСТЬ</title>
+<meta name="description" content="Твои сохранённые рецепты.">
+<meta name="theme-color" content="#150f18">
+<link rel="icon" href="assets/sign.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/golos-text-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/main.css"><script defer src="js/app.js"></script>
+</head><body>
+<a class="skip" href="#main">К содержанию</a>
+<header><div class="wrap bar"><a class="brand" href="index.html" aria-label="ЕСТЬ, главная"><img src="assets/logo.svg" alt="ЕСТЬ" width="116" height="59"></a>
+<button hidden class="switch" aria-expanded="false" aria-controls="links">Меню</button>
+<nav id="links" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="recipes.html">Рецепты</a><a href="about.html">О сервисе</a><a href="styleguide.html">Стайлгайд</a></nav>
+<a class="saved" href="saved.html" aria-current="page">Избранное <span data-count>0</span></a>
+</div></header>
+<main id="main"><div class="wrap space" data-catalog="saved">
+  <h1>Избранное</h1>
+  <p class="lead">Твои рецепты на этом устройстве.</p>
+  <p class="meta" aria-live="polite" id="found"></p>
+  <div class="grid"><article class="card" data-id="toast" data-price="55" data-minutes="10" data-tool="Сковорода">
+    <a href="toast.html"><div class="dish dish-0" aria-hidden="true"></div>
+      <h3>Яичница на тосте</h3>
+      <p class="meta">10 мин · ≈ 55 ₽ · Сковорода</p>
+    </a><button type="button" class="bookmark" data-save="toast" aria-pressed="false" aria-label="В избранное. Яичница на тосте"><svg width="21" height="25" viewBox="0 0 22 26" aria-hidden="true"><path d="M3 2H19V23L11 17L3 23Z" stroke="currentColor" stroke-width="2"/></svg></button>
+  </article><article class="card" data-id="pasta" data-price="115" data-minutes="20" data-tool="Кастрюля">
+    <a href="pasta.html"><div class="dish dish-1" aria-hidden="true"></div>
+      <h3>Паста с томатами</h3>
+      <p class="meta">20 мин · ≈ 115 ₽ · Кастрюля</p>
+    </a><button type="button" class="bookmark" data-save="pasta" aria-pressed="false" aria-label="В избранное. Паста с томатами"><svg width="21" height="25" viewBox="0 0 22 26" aria-hidden="true"><path d="M3 2H19V23L11 17L3 23Z" stroke="currentColor" stroke-width="2"/></svg></button>
+  </article><article class="card" data-id="oats" data-price="45" data-minutes="7" data-tool="Чайник">
+    <a href="oats.html"><div class="dish dish-2" aria-hidden="true"></div>
+      <h3>Овсянка с бананом</h3>
+      <p class="meta">7 мин · ≈ 45 ₽ · Чайник</p>
+    </a><button type="button" class="bookmark" data-save="oats" aria-pressed="false" aria-label="В избранное. Овсянка с бананом"><svg width="21" height="25" viewBox="0 0 22 26" aria-hidden="true"><path d="M3 2H19V23L11 17L3 23Z" stroke="currentColor" stroke-width="2"/></svg></button>
+  </article><article class="card" data-id="sandwich" data-price="85" data-minutes="10" data-tool="Сковорода">
+    <a href="sandwich.html"><div class="dish dish-3" aria-hidden="true"></div>
+      <h3>Сэндвич с сыром</h3>
+      <p class="meta">10 мин · ≈ 85 ₽ · Сковорода</p>
+    </a><button type="button" class="bookmark" data-save="sandwich" aria-pressed="false" aria-label="В избранное. Сэндвич с сыром"><svg width="21" height="25" viewBox="0 0 22 26" aria-hidden="true"><path d="M3 2H19V23L11 17L3 23Z" stroke="currentColor" stroke-width="2"/></svg></button>
+  </article><article class="card" data-id="crepes" data-price="65" data-minutes="30" data-tool="Сковорода">
+    <a href="crepes.html"><div class="dish dish-4" aria-hidden="true"></div>
+      <h3>Тонкие блины</h3>
+      <p class="meta">30 мин · ≈ 65 ₽ · Сковорода</p>
+    </a><button type="button" class="bookmark" data-save="crepes" aria-pressed="false" aria-label="В избранное. Тонкие блины"><svg width="21" height="25" viewBox="0 0 22 26" aria-hidden="true"><path d="M3 2H19V23L11 17L3 23Z" stroke="currentColor" stroke-width="2"/></svg></button>
+  </article><article class="card" data-id="couscous" data-price="130" data-minutes="10" data-tool="Чайник">
+    <a href="couscous.html"><div class="dish dish-5" aria-hidden="true"></div>
+      <h3>Кускус с овощами</h3>
+      <p class="meta">10 мин · ≈ 130 ₽ · Чайник</p>
+    </a><button type="button" class="bookmark" data-save="couscous" aria-pressed="false" aria-label="В избранное. Кускус с овощами"><svg width="21" height="25" viewBox="0 0 22 26" aria-hidden="true"><path d="M3 2H19V23L11 17L3 23Z" stroke="currentColor" stroke-width="2"/></svg></button>
+  </article></div>
+  <div hidden id="empty"><h2>Что будем готовить?</h2><p>Добавь блюдо в избранное с помощью закладки.</p><a class="btn" href="recipes.html">Выбрать рецепт</a></div>
+  <noscript>Без JavaScript доступны все рецепты. Для подбора и закладок включи JavaScript.</noscript>
+  <p class="hint">Цена за одну порцию. Для расчёта мы взяли примерные цены. В магазине стоимость продуктов может отличаться.</p></div></main>
+<footer><div class="wrap bar"><a class="brand" href="index.html" aria-label="ЕСТЬ, главная"><img src="assets/logo.svg" alt="ЕСТЬ" width="116" height="59"></a><p>Студенческие рецепты</p>
+<nav aria-label="Дополнительно"><a href="about.html">О сервисе</a><a href="styleguide.html#kit">UI Kit</a><a href="#main">Наверх</a></nav>
+</div></footer></body></html>

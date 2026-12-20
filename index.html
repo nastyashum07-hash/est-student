@@ -1,1 +1,149 @@
-<!doctype html><html lang="ru"><meta charset="utf-8"><title>ЕСТЬ</title><a href="./egg/">ЕСТЬ. Рецепты между парами</a></html>
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#181518" />
+    <title>ЕСТЬ · Две концепции сервиса питания для студентов</title>
+    <style>
+      @font-face {
+        font-family: Golos;
+        src: url("egg/fonts/golos-text-cyrillic-wght-normal.woff2")
+          format("woff2");
+        font-weight: 400 900;
+        font-display: swap;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        color: #faf3e6;
+        background: #181518;
+        font:
+          500 1.15rem/1.35 Golos,
+          Arial,
+          sans-serif;
+      }
+      main {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        min-height: 100svh;
+      }
+      section {
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        justify-items: start;
+        gap: 2rem;
+        padding: 5vw;
+      }
+      section + section {
+        background: #ff5015;
+        color: #150f18;
+      }
+      a {
+        color: inherit;
+        text-underline-offset: 0.25em;
+        padding-block: 0.7rem;
+      }
+      a:focus-visible {
+        outline: 3px solid currentColor;
+        outline-offset: 3px;
+      }
+      .logo {
+        height: clamp(3rem, 5vw, 5rem);
+        max-width: 100%;
+      }
+      .image {
+        display: grid;
+        align-items: center;
+        width: 100%;
+        justify-items: center;
+      }
+      .image img {
+        width: 100%;
+        height: min(45vh, 32vw);
+        object-fit: contain;
+        transition: scale 0.3s ease;
+      }
+      .image:hover img {
+        scale: 1.04;
+      }
+      h1 {
+        position: absolute;
+        clip-path: inset(100%);
+        height: 1px;
+        width: 1px;
+        overflow: hidden;
+      }
+      h2 {
+        font-size: clamp(2rem, 4vw, 5rem);
+        line-height: 1;
+        letter-spacing: -0.05em;
+        margin: 0 0 1.5rem;
+        font-weight: 800;
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+      }
+      @media (max-width: 740px) {
+        main {
+          grid-template-columns: 1fr;
+        }
+        section {
+          gap: 0.65rem;
+          padding: 1.8rem;
+        }
+        .image img {
+          height: 36vw;
+        }
+        h2 {
+          margin-bottom: 1rem;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .image img {
+          transition: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>ЕСТЬ. Сервис питания для студентов</h1>
+      <section>
+        <img class="logo" src="egg/assets/logo.svg" alt="ЕСТЬ" />
+        <a class="image" href="egg/"
+          ><img
+            src="egg/assets/egg.webp"
+            alt="Расписание-плита. Перейти на сайт"
+        /></a>
+        <div>
+          <h2>Расписание-плита</h2>
+          <nav aria-label="Расписание-плита">
+            <a href="egg/">Сайт</a><a href="egg/styleguide.html">Стайлгайд</a
+            ><a href="egg/styleguide.html#ui">UI Kit</a>
+          </nav>
+        </div>
+      </section>
+      <section>
+        <img class="logo" src="shadow/assets/logo-dark.svg" alt="ЕСТЬ" />
+        <a class="image" href="shadow/"
+          ><img
+            src="shadow/assets/wolf.svg"
+            alt="Звериная тень. Перейти на сайт"
+        /></a>
+        <div>
+          <h2>Звериная тень</h2>
+          <nav aria-label="Звериная тень">
+            <a href="shadow/">Сайт</a
+            ><a href="shadow/styleguide.html">Стайлгайд</a
+            ><a href="shadow/styleguide.html#kit">UI Kit</a>
+          </nav>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
