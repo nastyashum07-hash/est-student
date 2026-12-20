@@ -1,0 +1,14 @@
+{
+  "name": "est-student-recipes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ЕСТЬ — сайт-визитка и стайлгайд",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node scripts/check.mjs && node --check dist/js/app.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
